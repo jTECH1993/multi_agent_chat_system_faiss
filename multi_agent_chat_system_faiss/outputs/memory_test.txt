@@ -1,0 +1,21 @@
+=== memory_test.txt ===
+Time: 2025-09-07T08:21:16.775797
+Task ID: task-602cb230
+
+---- TRACE ----
+[Coordinator] Task task-602cb230 plan: ['recall']
+[MemoryAgent] Recall results.
+
+---- ANSWER ----
+From agent-state memory:
+- [ResearchAgent] Retrieved 5 items for 'What are the main types of neural networks?' (conf=0.9)
+- [MemoryAgent] Stored summary under kb:custom:8 (conf=0.8)
+- [AnalysisAgent]  Transformers train in parallel; attention is O(n^2). Consider sparse/linear attention for long sequences.  (conf=0.85)
+- [ResearchAgent] Retrieved 5 items for 'Research transformer architectures, analyze their computational efficiency, and summarize key trade-offs.' (conf=0.9)
+- [MemoryAgent] Stored summary under kb:custom:7 (conf=0.8)
+From knowledge base:
+- Neural Network Types (source: mock:wikipedia)
+- Learned: What are the main types of neural networks? (source: memory:Neural Network Types@mock:wikipedia; Comparison of ML Approaches@mock:notes; Recent Reinforcement Learning Papers (Mock)@mock:arxiv; ML Optimization Techniques@mock:textbook; Transformers Trade-offs@mock:blog)
+- Learned: Research transformer architectures, analyze their computational efficiency, and summarize key trade-offs. (source: memory:Transformers Trade-offs@mock:blog; Transformers Architecture Overview@mock:papersurvey; Recent Reinforcement Learning Papers (Mock)@mock:arxiv; Learned: What are the main types of neural networks?@memory:Neural Network Types@mock:wikipedia; Comparison of ML Approaches@mock:notes; Recent Reinforcement Learning Papers (Mock)@mock:arxiv; ML Optimization Techniques@mock:textbook; Transformers Trade-offs@mock:blog; ML Optimization Techniques@mock:textbook)
+- Comparison of ML Approaches (source: mock:notes)
+- ML Optimization Techniques (source: mock:textbook)

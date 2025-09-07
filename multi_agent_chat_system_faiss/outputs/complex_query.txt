@@ -1,0 +1,23 @@
+=== complex_query.txt ===
+Time: 2025-09-07T08:21:16.770696
+Task ID: task-b6a3b1cf
+
+---- TRACE ----
+[Coordinator] Task task-b6a3b1cf plan: ['research', 'analysis', 'remember']
+[ResearchAgent] - Transformers Trade-offs (source: mock:blog)
+- Transformers Architecture Overview (source: mock:papersurvey)
+- Recent Reinforcement Learning Papers (Mock) (source: mock:arxiv)
+- Learned: What are the main types of neural networks? (source: memory:Neural Network Types@mock:wikipedia; Comparison of ML Approaches@mock:notes; Recent Reinforcement Learning Papers (Mock)@mock:arxiv; ML Optimization Techniques@mock:textbook; Transformers Trade-offs@mock:blog)
+- ML Optimization Techniques (source: mock:textbook)
+[AnalysisAgent]  Transformers train in parallel; attention is O(n^2). Consider sparse/linear attention for long sequences. 
+[MemoryAgent] Stored summary.
+
+---- ANSWER ----
+Transformers train in parallel; attention is O(n^2). Consider sparse/linear attention for long sequences.
+
+---- CITATIONS ----
+- Transformers Trade-offs (mock:blog) score=0.318 id=kb:transformers_tradeoffs
+- Transformers Architecture Overview (mock:papersurvey) score=0.111 id=kb:transformers_overview
+- Recent Reinforcement Learning Papers (Mock) (mock:arxiv) score=0.09 id=kb:rl_recent_papers
+- Learned: What are the main types of neural networks? (memory:Neural Network Types@mock:wikipedia; Comparison of ML Approaches@mock:notes; Recent Reinforcement Learning Papers (Mock)@mock:arxiv; ML Optimization Techniques@mock:textbook; Transformers Trade-offs@mock:blog) score=0.086 id=kb:custom:7
+- ML Optimization Techniques (mock:textbook) score=0.035 id=kb:ml_optimization
